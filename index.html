@@ -102,20 +102,33 @@ h3{font-size:1.25rem;font-weight:620;line-height:1.4}
 .btn{width:100%;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.srv{transition:none}}
+.me{display:flex;flex-direction:column;gap:1.5rem;align-items:flex-start}
+.me img{width:11rem;height:11rem;border-radius:50%;object-fit:cover;border:9px solid var(--mint);background:var(--navy);display:block}
+.deep{background:var(--green)}.deep .row{border-color:#1d5a4b}.deep .where{color:#b6d6ca}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2.5rem}
+.big a{background:var(--black);border-radius:10px;padding:1.75rem;text-decoration:none;display:flex;flex-direction:column;gap:.25rem}
+.big a:hover{background:var(--navy)}
+.big b{font-size:clamp(2rem,4vw,3rem);line-height:1.2;font-weight:650;color:var(--mint)}
+.big span:last-child{color:var(--soft)}
+.certs{display:grid;gap:.45rem}
+.more{margin-top:2rem;font-weight:600}
+@media(max-width:760px){.big{grid-template-columns:minmax(0,1fr)}.me{order:-1}.me img{width:7.5rem;height:7.5rem;border-width:7px}.me{flex-direction:column}}
 </style>
 </head>
 <body>
 <a class="skip" href="#work" data-ar="انتقل إلى الأعمال">Skip to work</a>
 <header class="top"><div class="wrap">
 <a class="name" href="#top" data-ar="زيد الشريف">Zaid Alsharif</a>
-<nav aria-label="Main"><a href="#work" data-ar="الأعمال">Work</a>&emsp;<a href="#experience" data-ar="الخبرات">Experience</a>&emsp;<a href="#skills" data-ar="المهارات">Skills</a>&emsp;<a href="#contact" data-ar="تواصل">Contact</a></nav>
+<nav aria-label="Main"><a href="#work" data-ar="الأعمال">Work</a>&emsp;<a href="#experience" data-ar="الخبرات">Experience</a>&emsp;<a href="#skills" data-ar="المهارات">Skills</a>&emsp;<a href="#certificates" data-ar="الشهادات">Certificates</a>&emsp;<a href="#posts" data-ar="المنشورات">Posts</a>&emsp;<a href="#contact" data-ar="تواصل">Contact</a></nav>
 <button class="lang" id="lang" lang="ar">العربية</button>
 </div></header>
 <main id="top">
 <div class="hero"><div class="wrap">
 <div class="intro">
 <h1 data-ar="لكل تغيير في الكود وجهة.">Your code has somewhere to be.</h1>
+<div class="me"><img src="https://github.com/zaidalshreef.png?size=460" width="176" height="176" alt="Zaid Alsharif">
 <p data-ar="أنا زيد الشريف، مهندس أول في DevOps والمنصات، وأعمل في الرياض. أبني خطوط النشر والأتمتة وأنظمة الدخول التي توصله بأمان.">I’m Zaid Alsharif, a senior DevOps and platform engineer in Riyadh. I build the pipelines, automation and sign-in systems that get it there safely.</p>
+</div>
 </div>
 <figure class="map">
 <div id="map"></div>
@@ -144,6 +157,10 @@ h3{font-size:1.25rem;font-weight:620;line-height:1.4}
 <div class="rows">
 <article class="row"><h3><a href="https://github.com/zaidalshreef/Splunk" data-ar="مختبر Splunk">Splunk lab</a></h3><p data-ar="سجلات خمسة خوادم Docker Swarm في مكان واحد، مع لوحات للأمن والحاويات وحركة الشبكة، ويتم نشرها باستخدام Ansible.">Logs from five Docker Swarm servers in one place, with dashboards for security, containers and web traffic. Deployed with Ansible.</p></article>
 <article class="row"><h3 data-ar="المختبر المنزلي">Home lab</h3><p data-ar="خوادم Proxmox تشغّل Kubernetes و OpenShift/OKD، وأتدرب عليها على GitOps باستخدام Argo CD، مع سجلات صور خاصة وأدوات للهوية.">Proxmox servers running Kubernetes and OpenShift/OKD, where I practise GitOps with Argo CD, private registries and identity tools.</p></article>
+<article class="row"><h3><a href="https://github.com/zaidalshreef/neonova" data-ar="موقع NeoNova">NeoNova website</a></h3><p data-ar="موقع شركة مبني بـ Next.js ويعمل على Docker Swarm، ويدير Traefik الزيارات ويجدد شهادات HTTPS تلقائيًا.">Company website in Next.js, run on Docker Swarm. Traefik handles traffic and renews the HTTPS certificates by itself.</p></article>
+<article class="row"><h3><span data-ar="إدارة شحنات لمتاجر سلة">Shipping manager for Salla stores</span></h3><p data-ar="يستقبل الطلبات من سلة ويتابع كل شحنة ويطبع بوليصات PDF ويرسل الإشعارات. بنيته مع زميلة باستخدام Django، مع اختبارات وخط نشر على Jenkins.">Receives orders from Salla, tracks each shipment, prints PDF labels and notifies people. Built in Django with a teammate, with tests and a Jenkins pipeline.</p></article>
+<article class="row"><h3><span data-ar="مرشد مهني ذكي">Career mentor chatbot</span></h3><p data-ar="مساعد محادثة يقدم نصائح مهنية للطلاب، باستخدام LangChain ونموذج لغة عربي يعمل على جهازي. بنيته مع زميلة.">A chat assistant that gives students career advice, using LangChain and an Arabic language model running on my own machine. Built with a teammate.</p></article>
+<article class="row"><h3><a href="https://github.com/zaidalshreef/Casting-Agency-API" data-ar="واجهة برمجية لوكالة تمثيل">Casting agency API</a></h3><p data-ar="واجهة Flask لإدارة الأفلام والممثلين، ولكل دور صلاحياته المحددة. مشروعي في دورة تطوير الويب الشاملة.">A Flask API for managing films and actors, where each role can only do what it’s allowed to. My full-stack course project.</p></article>
 </div>
 </div></section>
 
@@ -165,8 +182,34 @@ h3{font-size:1.25rem;font-weight:620;line-height:1.4}
 <div class="row"><dt data-ar="الهوية والدخول">Identity and sign-in</dt><dd>Keycloak, ZITADEL, OIDC, SAML, LDAP, Active Directory</dd></div>
 <div class="row"><dt data-ar="المراقبة">Monitoring</dt><dd>Grafana, Loki, Tempo, Mimir, Elastic, Splunk, AppDynamics</dd></div>
 <div class="row"><dt data-ar="الحاويات">Containers</dt><dd data-ar="Docker و Docker Swarm و Podman. إضافة إلى Kubernetes و OpenShift و Helm و Argo CD من خلال الشهادة والمشاريع والمختبر.">Docker, Docker Swarm and Podman. Kubernetes, OpenShift, Helm and Argo CD through certification, projects and lab work.</dd></div>
-<div class="row"><dt data-ar="الشهادات والتعليم">Certificates and degree</dt><dd data-ar="شهادة CKAD سارية حتى مارس 2027. شهادة LFCS من 2024 إلى 2026. بكالوريوس علوم الحاسب، جامعة الملك سعود.">CKAD, valid to March 2027. LFCS, 2024 to 2026. B.Sc. in Computer Science, King Saud University.</dd></div>
 </dl>
+</div></section>
+
+<section id="certificates" class="deep"><div class="wrap">
+<h2 data-ar="شهادات يمكنك التحقق منها">Certificates you can check</h2>
+<div class="big">
+<a href="https://www.credly.com/badges/aefea219-3809-40dd-a4b4-4171ae8641e4"><b>CKAD</b><span data-ar="مطور تطبيقات Kubernetes معتمد">Certified Kubernetes Application Developer</span><span data-ar="The Linux Foundation، سارية حتى مارس 2027">The Linux Foundation, valid to March 2027</span></a>
+<a href="https://www.credly.com/badges/c42cc5b7-2cf3-418f-9312-5ab6ff2d2733"><b>LFCS</b><span data-ar="مدير أنظمة معتمد من Linux Foundation">Linux Foundation Certified System Administrator</span><span data-ar="The Linux Foundation، من 2024 إلى 2026">The Linux Foundation, 2024 to 2026</span></a>
+</div>
+<div class="rows">
+<div class="row"><h3 data-ar="Kubernetes والحاويات">Kubernetes and containers</h3><ul class="certs"><li><a href="https://learn.kodekloud.com/certificate/c84e028f-1104-4027-ae8a-ed0487e3d36a">Helm for Beginners</a> <span class="where">2026</span></li><li><a href="https://learn.kodekloud.com/certificate/4b9a4c8e-a845-40f4-82ff-283619da7e1e">OpenShift 4</a> <span class="where">2024</span></li><li><a href="https://kodekloud.com/certificate-verification/8601B9DC5A-85FBC336DD-85FB86CBB2/">Kubernetes for the Absolute Beginners</a> <span class="where">2024</span></li><li><a href="https://kodekloud.com/certificate-verification/8601B9DC5A-85FBC310FE-85FB86CBB2/">Docker Training Course</a> <span class="where">2024</span></li><li><a href="https://www.udemy.com/certificate/UC-6aba7926-57c3-4f43-b63f-e3a0462bc480/">Docker Mastery with Kubernetes and Swarm</a> <span class="where">2022</span></li></ul></div>
+<div class="row"><h3 data-ar="DevOps والأتمتة">DevOps and automation</h3><ul class="certs"><li><a href="https://learn.kodekloud.com/certificate/3341b72f-0f39-4f3d-857d-86bfcde34f7e">Jenkins for Beginners</a> <span class="where">2026</span></li><li><a href="https://learn.kodekloud.com/certificate/1962d113-9348-470b-a1c0-738d8b02e2ca">Golang</a> <span class="where">2026</span></li><li><a href="https://www.udemy.com/certificate/UC-8dadc80c-a296-45cc-9f44-5a917b9004ab/">AppDynamics APM</a> <span class="where">2025</span></li><li><a href="https://kodekloud.com/certificate-verification/8601B9DC5A-2DF86409FDEA-85FB86CBB2/">Fundamentals of DevOps</a> <span class="where">2024</span></li><li><a href="https://kodekloud.com/certificate-verification/8601B9DC5A-2DFAC4115838-85FB86CBB2/">Advanced Bash Scripting</a> <span class="where">2024</span></li></ul></div>
+<div class="row"><h3 data-ar="Linux">Linux</h3><ul class="certs"><li><a href="https://certificates.cloudacademy.com/13d7c6c970285e646768b8034cf46e4995699e14.pdf">LPIC-101 course</a> <span class="where">2023</span></li><li><a href="https://certificates.cloudacademy.com/77e80d1b002b63c4a0ee4658419160a7164f002b.pdf">LPIC-102 course</a> <span class="where">2023</span></li><li><a href="https://certificates.cloudacademy.com/3d3466071e5919e9692eea36b85b05c9ce6e1ac2.pdf">Linux Administration Bootcamp</a> <span class="where">2023</span></li><li><a href="https://www.coursera.org/verify/professional-cert/7PEFKG6BBWCU">Google IT Support Professional</a> <span class="where">2022</span></li></ul></div>
+<div class="row"><h3 data-ar="السحابة والعضويات">Cloud and membership</h3><p data-ar="خمس شهادات من Alibaba Cloud بين 2022 و2024، منها ACP في الحوسبة السحابية. وعضو الهيئة السعودية للمهندسين حتى مارس 2027.">Five Alibaba Cloud certificates held from 2022 to 2024, including Professional in Cloud Computing. Member of the Saudi Council of Engineers to March 2027.</p></div>
+<div class="row"><h3 data-ar="الدرجة العلمية">Degree</h3><p data-ar="بكالوريوس علوم الحاسب، جامعة الملك سعود، 2017.">B.Sc. in Computer Science, King Saud University, 2017.</p></div>
+</div>
+</div></section>
+
+<section id="posts"><div class="wrap">
+<h2 data-ar="من منشوراتي على LinkedIn">From my LinkedIn</h2>
+<div class="rows">
+<article class="row"><h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7456041498535583744" data-ar="GitOps باستخدام Argo CD">GitOps with Argo CD</a></h3><p><span data-ar="أنهيت دورة عن إدارة النشر من Git، بحيث يوضح المستودع دائمًا ما يجب أن يعمل.">Finished a course on running deployments from Git, so the repository always shows what should be live.</span> <time class="where" data-ar="مايو 2026">May 2026</time></p></article>
+<article class="row"><h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7454952130454454272" data-ar="Helm">Helm</a></h3><p><span data-ar="ما تعلمته عن تجهيز تطبيقات Kubernetes وإصدارها وضبطها.">What I learned about packaging, releasing and configuring Kubernetes apps.</span> <time class="where" data-ar="أبريل 2026">April 2026</time></p></article>
+<article class="row"><h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7451690229414916096" data-ar="Go">Go</a></h3><p><span data-ar="أضفت لغة Go إلى أدواتي في تطوير الخدمات و DevOps.">Adding Go to my toolkit for backend and DevOps work.</span> <time class="where" data-ar="أبريل 2026">April 2026</time></p></article>
+<article class="row"><h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7337654249511608320" data-ar="AppDynamics">AppDynamics</a></h3><p><span data-ar="شهادة في معرفة أسباب بطء التطبيقات.">A certificate in finding out why an application is slow.</span> <time class="where" data-ar="يونيو 2025">June 2025</time></p></article>
+<article class="row"><h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7301584067886485504" data-ar="اجتياز CKAD">Passing the CKAD</a></h3><p><span data-ar="اختبار Kubernetes الذي كنت أستعد له.">The Kubernetes exam I’d been working towards.</span> <time class="where" data-ar="مارس 2025">March 2025</time></p></article>
+</div>
+<p class="more"><a href="https://www.linkedin.com/in/zaid-alsharif-/recent-activity/all/" data-ar="كل المنشورات على LinkedIn">All posts on LinkedIn</a></p>
 </div></section>
 </main>
 <footer id="contact" class="end"><section><div class="wrap">
@@ -197,7 +240,7 @@ const lab=(x,y,t,a)=>`<text x="${x}" y="${y}" text-anchor="${a}">${t}</text>`,e=
 let h=`<svg viewBox="0 0 ${s.w} ${s.h}" role="img" aria-label="${T[L].st.join(', ')}" direction="ltr"><path d="${d(S)}" fill="none" stroke="#ff7389" stroke-width="10" stroke-dasharray="4 14" stroke-linecap="round"/><path d="${d(P)}" fill="none" stroke="#3ddc97" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>`;
 P.forEach(q=>{if(q[2]===undefined)return;h+=`<circle id="s${q[2]}" cx="${q[0]}" cy="${q[1]}" r="17" fill="#053a2e" stroke="#3ddc97" stroke-width="7"/>`;
 h+=v?lab(q[0]+34*e,q[1]+7,T[L].st[q[2]],'start'):lab(q[0],q[1]-38,T[L].st[q[2]],'middle')});
-const z=S[2];h+=`<circle id="sx" cx="${z[0]}" cy="${z[1]}" r="13" fill="#053a2e" stroke="#ff7389" stroke-width="6"/>`+lab(z[0]+(v?26:30)*e,z[1]+7,T[L].side,'start');
+const z=S[2];h+=`<circle id="sx" cx="${z[0]}" cy="${z[1]}" r="13" fill="#053a2e" stroke="#ff7389" stroke-width="6"/>`+lab(z[0]+(v?42:46)*e,z[1]+7,T[L].side,'start');
 h+='<g id="train"><rect x="-32" y="-15" width="64" height="30" rx="9" fill="#2563eb" stroke="#fff" stroke-width="4"/><path d="M-17-3h10M-3-3H7M11-3h9" stroke="#fff" stroke-width="7"/></g></svg>';
 $('#map').innerHTML=h;
 if(rtl)document.querySelectorAll('#map text').forEach(t=>{t.setAttribute('direction','rtl')});
