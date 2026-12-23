@@ -1,0 +1,213 @@
+%PDF-1.4
+1 0 obj
+<</Type/Catalog/Pages 2 0 R/Lang(en)/ViewerPreferences<</DisplayDocTitle true>>>>
+endobj
+2 0 obj
+<</Type/Pages/Count 2/Kids[6 0 R 8 0 R]>>
+endobj
+3 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>
+endobj
+5 0 obj
+<</Title(Zaid Alsharif, Senior DevOps Engineer CV)/Author(Zaid Alsharif)>>
+endobj
+6 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 7 0 R/Annots[10 0 R 11 0 R 12 0 R 13 0 R]>>
+endobj
+7 0 obj
+<</Length 7829>>
+stream
+BT /F2 24 Tf .05 .22 .42 rg 46.00 796.00 Td (Zaid Alsharif) Tj ET
+BT /F2 11.5 Tf .1 .1 .12 rg 46.00 776.00 Td (Senior DevOps and Platform Engineer, Riyadh, Saudi Arabia) Tj ET
+BT /F1 10 Tf .05 .22 .42 rg 46.00 759.00 Td (zaidalshreef@gmail.com) Tj ET
+BT /F1 10 Tf .05 .22 .42 rg 171.62 759.00 Td (linkedin.com/in/zaid-alsharif-) Tj ET
+BT /F1 10 Tf .05 .22 .42 rg 313.76 759.00 Td (github.com/zaidalshreef) Tj ET
+BT /F1 10 Tf .05 .22 .42 rg 435.36 759.00 Td (zaidalshreef.github.io) Tj ET
+BT /F2 12.5 Tf .05 .22 .42 rg 46.00 736.00 Td (Summary) Tj ET
+.05 .22 .42 RG .8 w 46 731.00 m 549 731.00 l S
+BT /F1 10 Tf .1 .1 .12 rg 46.00 716.00 Td (DevOps and platform engineer with 4+ years of hands-on experience building delivery platforms, automating ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 46.00 702.40 Td (infrastructure and integrating enterprise systems for Saudi government and private-sector clients, within 8+ years ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 46.00 688.80 Td (of professional experience. Implemented a developer platform with GitLab, Nexus and Portainer, and co-built a ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 46.00 675.20 Td (production booking platform from scratch. CKAD-certified, with a backend development background.) Tj ET
+BT /F2 12.5 Tf .05 .22 .42 rg 46.00 650.10 Td (Skills) Tj ET
+.05 .22 .42 RG .8 w 46 645.10 m 549 645.10 l S
+BT /F2 10 Tf .1 .1 .12 rg 46.00 630.10 Td (Platform and CI/CD:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 140.45 630.10 Td ( GitLab CI/CD, reusable CI/CD components, GitHub Actions, Nexus Repository, Portainer, ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 46.00 616.50 Td (SonarQube, Trivy) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 46.00 600.40 Td (Infrastructure as code:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 154.36 600.40 Td ( Terraform, Ansible, Bash, Python) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 46.00 584.30 Td (Containers:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 101.56 584.30 Td ( Docker, Docker Compose, Docker Swarm, Podman; Kubernetes \(CKAD\), AKS, OpenShift/OKD, ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 46.00 570.70 Td (Helm and Argo CD through certification, project and lab work) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 46.00 554.60 Td (Observability:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 112.69 554.60 Td ( Grafana, Loki, Tempo, Mimir, Elastic APM/Fleet, Splunk, AppDynamics) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 46.00 538.50 Td (Identity and security:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 146.58 538.50 Td ( Keycloak, ZITADEL, SSO, OIDC, SAML, RBAC, LDAP/AD, ADFS, Kerberos, SSL/TLS) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 46.00 522.40 Td (Systems and backend:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 154.37 522.40 Td ( Linux, Windows Server, Proxmox, Nginx, HAProxy, PostgreSQL, Node.js, Express, ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 46.00 508.80 Td (Next.js, REST APIs) Tj ET
+BT /F2 12.5 Tf .05 .22 .42 rg 46.00 483.70 Td (Experience) Tj ET
+.05 .22 .42 RG .8 w 46 478.70 m 549 478.70 l S
+BT /F2 10.5 Tf .1 .1 .12 rg 46.00 459.70 Td (DevOps Engineer) Tj ET
+BT /F1 10.5 Tf .1 .1 .12 rg 133.53 459.70 Td (, Confidential employer, Riyadh) Tj ET
+BT /F1 9.5 Tf .35 .35 .38 rg 465.03 459.70 Td (Sep 2024 – Present) Tj ET
+.05 .22 .42 rg 49 446.90 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 444.70 Td (Implemented a ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 127.92 444.70 Td (developer platform) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 217.94 444.70 Td ( and deployed its core tooling: GitLab for source control and CI/CD, Nexus ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 431.10 Td (for artifact management and Portainer for container management.) Tj ET
+.05 .22 .42 rg 49 417.70 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 415.50 Td (Created ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 97.35 415.50 Td (reusable CI/CD components) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 230.71 415.50 Td ( that standardize how teams build and deploy.) Tj ET
+.05 .22 .42 rg 49 402.10 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 399.90 Td (Built and deployed an ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 157.95 399.90 Td (AI platform) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 210.73 399.90 Td ( alongside the developer tooling.) Tj ET
+.05 .22 .42 rg 49 386.50 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 384.30 Td (Designed highly available, scalable architectures for critical applications, covering disaster recovery readiness ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 370.70 Td (and production migrations.) Tj ET
+.05 .22 .42 rg 49 357.30 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 355.10 Td (Implemented application performance monitoring with AppDynamics and wrote operational runbooks.) Tj ET
+BT /F2 10.5 Tf .1 .1 .12 rg 46.00 335.50 Td (Backend Developer \(Part-time\)) Tj ET
+BT /F1 10.5 Tf .1 .1 .12 rg 198.87 335.50 Td (, Flawless, Remote) Tj ET
+BT /F1 9.5 Tf .35 .35 .38 rg 457.12 335.50 Td (Dec 2023 – Dec 2025) Tj ET
+.05 .22 .42 rg 49 322.70 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 320.50 Td (Co-built the career guidance and booking platform from scratch) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 362.39 320.50 Td ( with one other engineer, replacing a ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 306.90 Td (Webflow and Salla MVP with a custom system on Express, PostgreSQL and Next.js.) Tj ET
+.05 .22 .42 rg 49 293.50 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 291.30 Td (Improved performance of existing services by ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 262.96 291.30 Td (about 70%) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 312.97 291.30 Td ( through refactoring, query optimization and profiling.) Tj ET
+.05 .22 .42 rg 49 277.90 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 275.70 Td (Built CI/CD pipelines with release conventions and rollback readiness.) Tj ET
+.05 .22 .42 rg 49 262.30 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 260.10 Td (Rolled out multi-tenant identity management with ZITADEL \(OIDC/SAML\), using granular RBAC and API ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 246.50 Td (scopes to remove hard-coded credentials.) Tj ET
+.05 .22 .42 rg 49 233.10 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 230.90 Td (Implemented observability with Loki, Grafana, Tempo, Mimir and Elastic APM, speeding up root-cause ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 217.30 Td (analysis.) Tj ET
+BT /F2 10.5 Tf .1 .1 .12 rg 46.00 197.70 Td (Senior Systems Integration Engineer) Tj ET
+BT /F1 10.5 Tf .1 .1 .12 rg 229.80 197.70 Td (, Modprex, Riyadh) Tj ET
+BT /F1 9.5 Tf .35 .35 .38 rg 457.10 197.70 Td (Sep 2023 – Aug 2024) Tj ET
+.05 .22 .42 rg 49 184.90 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 182.70 Td (Implemented enterprise SSO with Keycloak and engineered a first-login webhook to sync user profiles, cutting ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 169.10 Td (manual onboarding by ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 160.72 169.10 Td (about 70%) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 210.73 169.10 Td (.) Tj ET
+.05 .22 .42 rg 49 155.70 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 153.50 Td (Connected multiple enterprise applications and APIs, improving operational efficiency by ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 452.50 153.50 Td (about 60%) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 502.51 153.50 Td (.) Tj ET
+.05 .22 .42 rg 49 140.10 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 137.90 Td (Codified infrastructure and deployments with ) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 259.08 137.90 Td (Terraform and Ansible) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 365.77 137.90 Td ( for repeatable environments and ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 124.30 Td (consistent releases.) Tj ET
+.05 .22 .42 rg 49 110.90 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 108.70 Td (Delivered server migrations, upgrades, SSL and authentication integrations for government clients including ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 95.10 Td (the Communications, Space and Technology Commission, Ministry of Tourism, Royal Commission for AlUla, ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 81.50 Td (General Entertainment Authority, Saudi Commission for Health Specialties and Mawhiba.) Tj ET
+endstream
+endobj
+8 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 9 0 R/Annots[]>>
+endobj
+9 0 obj
+<</Length 4588>>
+stream
+BT /F2 10.5 Tf .1 .1 .12 rg 46.00 786.00 Td (Operations and Installation Specialist) Tj ET
+BT /F1 10.5 Tf .1 .1 .12 rg 233.31 786.00 Td (, Modprex, Riyadh) Tj ET
+BT /F1 9.5 Tf .35 .35 .38 rg 457.11 786.00 Td (Nov 2022 – Sep 2023) Tj ET
+.05 .22 .42 rg 49 773.20 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 771.00 Td (Automated BIC system installation with Python and Docker, including offline installs for restricted networks and ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 757.40 Td (tenant automation.) Tj ET
+.05 .22 .42 rg 49 744.00 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 741.80 Td (Integrated client systems with LDAP/AD, Kerberos, Azure AD/ADFS, SMTP and SAML SSO, and standardized ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 728.20 Td (the installation documentation.) Tj ET
+BT /F2 10.5 Tf .1 .1 .12 rg 46.00 708.60 Td (Operations and Administration) Tj ET
+BT /F1 10.5 Tf .1 .1 .12 rg 200.02 708.60 Td (, Maan Al-Jasser & Partners, Saudi Arabia) Tj ET
+BT /F1 9.5 Tf .35 .35 .38 rg 462.40 708.60 Td (Jul 2018 – Mar 2022) Tj ET
+.05 .22 .42 rg 49 695.80 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 693.60 Td (Held an operations and administration role at an iron and steel company before moving into technology full ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 680.00 Td (time.) Tj ET
+BT /F2 12.5 Tf .05 .22 .42 rg 46.00 655.40 Td (Selected projects) Tj ET
+.05 .22 .42 RG .8 w 46 650.40 m 549 650.40 l S
+.05 .22 .42 rg 49 637.60 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 635.40 Td (ZoneAPI on Azure Kubernetes Service:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 244.60 635.40 Td ( Terraform infrastructure, Helm deployment and a GitHub Actions ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 621.80 Td (pipeline with Trivy security scanning.) Tj ET
+.05 .22 .42 rg 49 608.40 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 606.20 Td (Splunk SIEM lab:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 140.13 606.20 Td ( Splunk Enterprise with forwarders across a five-node Docker Swarm cluster, deployed with ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 592.60 Td (Ansible, with dashboards for security, containers, proxy traffic and infrastructure health.) Tj ET
+.05 .22 .42 rg 49 579.20 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 577.00 Td (PostgreSQL high-availability template:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 242.38 577.00 Td ( two-node streaming replication with Patroni, etcd and HAProxy, ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 563.40 Td (deployed by script.) Tj ET
+.05 .22 .42 rg 49 550.00 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 547.80 Td (Home lab:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 107.34 547.80 Td ( multi-node Proxmox environment running Kubernetes and OpenShift/OKD, with Argo CD, MinIO, ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 534.20 Td (Nexus and identity tooling.) Tj ET
+BT /F2 12.5 Tf .05 .22 .42 rg 46.00 509.60 Td (Certifications and training) Tj ET
+.05 .22 .42 RG .8 w 46 504.60 m 549 504.60 l S
+.05 .22 .42 rg 49 491.80 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 489.60 Td (CKAD: Certified Kubernetes Application Developer) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 300.70 489.60 Td (, The Linux Foundation, valid to Mar 2027) Tj ET
+.05 .22 .42 rg 49 476.20 2.6 2.6 re f
+BT /F2 10 Tf .1 .1 .12 rg 59.00 474.00 Td (LFCS: Linux Foundation Certified System Administrator) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 325.14 474.00 Td (, Mar 2024 – Mar 2026 \(expired\)) Tj ET
+.05 .22 .42 rg 49 460.60 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 458.40 Td (Google IT Support Professional Certificate, Mar 2022) Tj ET
+.05 .22 .42 rg 49 445.00 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 442.80 Td (Alibaba Cloud, Nov 2022 – Nov 2024 \(expired\): Cloud Computing Professional \(ACP\), Cloud Computing ) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 59.00 429.20 Td (Associate, Developer Associate, and Specialty in RDS and Innovative Computing) Tj ET
+.05 .22 .42 rg 49 415.80 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 413.60 Td (KodeKloud courses: GitOps with Argo CD, Helm, Jenkins and Go \(2026\); OpenShift 4 \(2024\)) Tj ET
+.05 .22 .42 rg 49 400.20 2.6 2.6 re f
+BT /F1 10 Tf .1 .1 .12 rg 59.00 398.00 Td (Udemy course: Cisco AppDynamics Application Performance Management, Jun 2025) Tj ET
+BT /F2 12.5 Tf .05 .22 .42 rg 46.00 373.40 Td (Education and languages) Tj ET
+.05 .22 .42 RG .8 w 46 368.40 m 549 368.40 l S
+BT /F2 10 Tf .1 .1 .12 rg 46.00 353.40 Td (B.Sc. in Computer Science) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 173.26 353.40 Td (, King Saud University, Riyadh, 2017) Tj ET
+BT /F2 10 Tf .1 .1 .12 rg 46.00 337.30 Td (Languages:) Tj ET
+BT /F1 10 Tf .1 .1 .12 rg 102.12 337.30 Td ( Arabic \(native\), English \(professional\)) Tj ET
+endstream
+endobj
+10 0 obj
+<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[46.0 756.0 155.6 769.0]/A<</S/URI/URI(mailto:zaidalshreef@gmail.com)>>>>
+endobj
+11 0 obj
+<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[171.6 756.0 297.8 769.0]/A<</S/URI/URI(https://www.linkedin.com/in/zaid-alsharif-/)>>>>
+endobj
+12 0 obj
+<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[313.8 756.0 419.4 769.0]/A<</S/URI/URI(https://github.com/zaidalshreef)>>>>
+endobj
+13 0 obj
+<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[435.4 756.0 529.9 769.0]/A<</S/URI/URI(https://zaidalshreef.github.io)>>>>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000163 00000 n 
+0000000251 00000 n 
+0000000344 00000 n 
+0000000434 00000 n 
+0000000591 00000 n 
+0000008470 00000 n 
+0000008600 00000 n 
+0000013238 00000 n 
+0000013373 00000 n 
+0000013523 00000 n 
+0000013661 00000 n 
+trailer
+<</Size 14/Root 1 0 R/Info 5 0 R>>
+startxref
+13798
+%%EOF
