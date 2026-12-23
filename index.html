@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zaid Alsharif, Senior DevOps and Platform Engineer in Riyadh</title>
+<meta name="description" content="Zaid Alsharif builds CI/CD pipelines, automation and secure sign-in for engineering teams. Send a change down the line and watch his pipeline test it, scan it and ship it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zaidalshreef.github.io/">
+<meta property="og:title" content="Zaid Alsharif, Senior DevOps and Platform Engineer">
+<meta property="og:description" content="Send a change down the line and watch a real pipeline test it, scan it and ship it.">
+<meta property="og:image" content="https://zaidalshreef.github.io/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#060a12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23053a2e'/%3E%3Cpath d='M4 11h9l6 10h9' fill='none' stroke='%233ddc97' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/alexandria@5/index.css">
+<style>
+:root{--mint:#3ddc97;--ink:#eef5f7;--soft:#a9bad0;--rule:#26344f;--black:#060a12;--green:#053a2e;--navy:#0b1e45;--blue:#2563eb;--go:#0b7a57;--stop:#ff7389;--w:72rem;color-scheme:dark}
+*,::before,::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--black);color:var(--ink);font:400 1.0625rem/1.65 "Alexandria Variable",Alexandria,"Segoe UI",Tahoma,sans-serif}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:2px}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+h1,h2,h3{text-wrap:balance}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 2.5rem,var(--w));margin-inline:auto}
+.skip{position:absolute;inset-inline-start:-999px}
+.skip:focus{inset-inline-start:1rem;top:1rem;background:var(--blue);padding:.5rem 1rem;z-index:9}
+.top{background:var(--black);color:#fff;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:1.75rem;min-height:3.75rem}
+.top a{text-decoration:none}
+.top a:hover{text-decoration:underline}
+.name{font-weight:600;margin-inline-end:auto}
+.lang{font:inherit;font-weight:600;color:#fff;background:var(--blue);border:0;border-radius:6px;padding:.35rem .9rem;cursor:pointer}
+.hero{background:var(--green);padding-block:clamp(2.5rem,6vw,5rem) 2.5rem}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.5rem 4rem;align-items:end}
+h1{font-size:clamp(2.5rem,6.6vw,5.25rem);line-height:1.02;font-weight:650;letter-spacing:-.035em}
+[lang=ar] h1{line-height:1.25;letter-spacing:0}
+.intro p{font-size:1.125rem;max-width:34ch}
+.map{margin-top:clamp(1.5rem,4vw,3rem)}
+.map svg{display:block;width:100%;height:auto;overflow:visible}
+.map text{font-weight:600;font-size:19px;fill:var(--ink)}
+.panel{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;background:var(--black);color:#fff;border-radius:10px;padding:1.1rem 1.25rem;margin-top:1.5rem}
+.btn{font:inherit;font-weight:600;border:0;border-radius:6px;padding:.7rem 1.3rem;cursor:pointer;background:var(--mint);color:#04211a;text-decoration:none;display:inline-block}
+.btn:hover{background:#7cebba}
+.btn[disabled]{opacity:.55;cursor:default}
+.check{display:flex;gap:.6rem;align-items:center;cursor:pointer}
+.check input{width:1.25rem;height:1.25rem;accent-color:var(--stop);margin:0}
+.say{flex:1 1 20rem;min-height:3.3em;display:flex;align-items:center}
+.note{margin-top:1rem;font-size:1rem}
+section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1.12;font-weight:620;letter-spacing:-.025em;max-width:20ch}
+[lang=ar] h2{line-height:1.4;letter-spacing:0}
+h3{font-size:1.25rem;font-weight:620;line-height:1.4}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2.5rem 4.5rem;align-items:start}
+.two p{margin-top:1.1rem;max-width:46ch}
+.votes{border:0;margin:1.75rem 0 1.25rem;padding:0;display:grid;gap:.7rem}
+.votes input{accent-color:var(--mint);width:1.15rem;height:1.15rem}
+.dark{background:var(--blue);color:#fff}
+.dark:hover{background:#1d4fc4}
+.rack{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
+.srv{border:3px solid #4a6aa8;background:var(--navy);border-radius:10px;padding:1.1rem;min-height:13rem;display:flex;flex-direction:column;gap:.35rem;transition:background-color .3s,border-color .3s,color .3s}
+.srv b{font-weight:620}
+.srv span{font-size:1rem;color:var(--soft)}
+.srv .v{margin-top:auto;padding-top:.8rem;border-top:2px solid currentColor;color:inherit}
+.srv.main{background:var(--go);border-color:var(--go);color:#fff}
+.srv.main span{color:#fff}
+.srv.off{background:none;border-style:dashed;border-color:var(--stop);color:var(--stop)}
+.srv.off span{color:inherit}
+.srv.none{background:none;border-style:dashed;border-color:#3a4a6b;color:var(--soft)}
+.result{margin-top:1.1rem;font-weight:600;min-height:3.4em}
+.grey{background:var(--navy)}
+.stops{margin-top:3rem}
+.stop{display:grid;grid-template-columns:14.5rem 2.5rem minmax(0,1fr);gap:0 1.5rem;position:relative}
+.stop time{text-align:end;font-weight:600;padding-top:.1rem}
+.rail{position:relative}
+.rail::before{content:"";position:absolute;inset-block:0;inset-inline-start:calc(50% - 5px);width:10px;background:#5aa2ff}
+.stop:first-child .rail::before{top:1rem}
+.stop:last-child .rail::before{bottom:auto;height:1rem}
+.rail::after{content:"";position:absolute;top:0;inset-inline-start:calc(50% - 1rem);width:2rem;height:2rem;border-radius:50%;background:var(--navy);border:5px solid #5aa2ff}
+.stop.now .rail::after{background:var(--mint);border-color:#fff}
+.stop div:last-child{padding-bottom:2.75rem;max-width:58ch}
+.stop p{margin-top:.5rem}
+.where{color:var(--soft)}
+.rows{margin-top:2.5rem;border-top:3px solid var(--mint)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:.4rem 3rem;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.row dt,.row h3{font-size:1.125rem;font-weight:620}
+.end{background:#0c3b8f}.end .btn{background:var(--black)}.end .btn:hover{background:#1a2438}
+.end p{margin:1.25rem 0 2rem;max-width:48ch;font-size:1.125rem}
+.links{display:flex;flex-wrap:wrap;gap:.9rem}
+.end small{display:block;margin-top:3.5rem;font-size:1rem}
+@media(max-width:760px){
+.top nav{display:none}
+.intro,.two,.row{grid-template-columns:minmax(0,1fr)}
+.map svg{max-width:25rem}
+.rack{gap:.5rem}.srv{padding:.8rem;min-height:12.5rem;font-size:.95rem}.srv span{font-size:.9rem}
+.stop{grid-template-columns:2rem minmax(0,1fr);gap:0 1rem}
+.stop time{grid-column:2;grid-row:1;text-align:start}
+.rail{grid-column:1;grid-row:1/3}
+.stop div:last-child{grid-column:2}
+.btn{width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.srv{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work" data-ar="انتقل إلى الأعمال">Skip to work</a>
+<header class="top"><div class="wrap">
+<a class="name" href="#top" data-ar="زيد الشريف">Zaid Alsharif</a>
+<nav aria-label="Main"><a href="#work" data-ar="الأعمال">Work</a>&emsp;<a href="#experience" data-ar="الخبرات">Experience</a>&emsp;<a href="#skills" data-ar="المهارات">Skills</a>&emsp;<a href="#contact" data-ar="تواصل">Contact</a></nav>
+<button class="lang" id="lang" lang="ar">العربية</button>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="intro">
+<h1 data-ar="لكل تغيير في الكود وجهة.">Your code has somewhere to be.</h1>
+<p data-ar="أنا زيد الشريف، مهندس أول في DevOps والمنصات، وأعمل في الرياض. أبني خطوط النشر والأتمتة وأنظمة الدخول التي توصله بأمان.">I’m Zaid Alsharif, a senior DevOps and platform engineer in Riyadh. I build the pipelines, automation and sign-in systems that get it there safely.</p>
+</div>
+<figure class="map">
+<div id="map"></div>
+<div class="panel">
+<button class="btn" id="send" data-ar="أرسل تغييرًا">Send a change</button>
+<label class="check"><input type="checkbox" id="bad"><span data-ar="أخفِ فيه ثغرة حرجة">Hide a critical flaw in it</span></label>
+<p class="say" id="say" role="status"></p>
+</div>
+<figcaption class="note" data-ar='يتبع هذا الخط مراحل النشر الفعلية في مشروعي ZoneAPI على Azure. <a href="https://github.com/zaidalshreef/ZoneAPI">اطّلع على الكود</a>'>This line follows the real pipeline in my ZoneAPI project on Azure. <a href="https://github.com/zaidalshreef/ZoneAPI">See the code</a></figcaption>
+</figure>
+</div></div>
+
+<section id="work"><div class="wrap">
+<div class="two">
+<div>
+<h2 data-ar="أوقف خادمًا، وشاهد ما يبقى.">Stop a server. See what survives.</h2>
+<p data-ar="يحتفظ قالب PostgreSQL الذي أعددته بنسختين متزامنتين من قاعدة البيانات. يقرر Patroni من يتولى العمل عند العطل، لكن بشرط بقاء أغلبية أعضاء etcd للتصويت.">My PostgreSQL template keeps two copies of a database in sync. Patroni picks who takes over after a failure, but only while most etcd members are still there to vote.</p>
+<fieldset class="votes"><legend class="skip" data-ar="عدد المصوتين">Number of voters</legend>
+<label class="check"><input type="radio" name="v" value="2" checked><span data-ar="مصوتان، كما في القالب">Two voters, as the template ships</span></label>
+<label class="check"><input type="radio" name="v" value="3"><span data-ar="ثلاثة مصوتين، كما تتطلب بيئة الإنتاج">Three voters, as production needs</span></label></fieldset>
+<button class="btn dark" id="kill"></button>
+<p><a href="https://github.com/zaidalshreef/zipline-ha-template" data-ar="كود القالب">See the template</a></p>
+</div>
+<div><div class="rack" id="rack"></div><p class="result" id="result" role="status"></p></div>
+</div>
+<div class="rows">
+<article class="row"><h3><a href="https://github.com/zaidalshreef/Splunk" data-ar="مختبر Splunk">Splunk lab</a></h3><p data-ar="سجلات خمسة خوادم Docker Swarm في مكان واحد، مع لوحات للأمن والحاويات وحركة الشبكة، ويتم نشرها باستخدام Ansible.">Logs from five Docker Swarm servers in one place, with dashboards for security, containers and web traffic. Deployed with Ansible.</p></article>
+<article class="row"><h3 data-ar="المختبر المنزلي">Home lab</h3><p data-ar="خوادم Proxmox تشغّل Kubernetes و OpenShift/OKD، وأتدرب عليها على GitOps باستخدام Argo CD، مع سجلات صور خاصة وأدوات للهوية.">Proxmox servers running Kubernetes and OpenShift/OKD, where I practise GitOps with Argo CD, private registries and identity tools.</p></article>
+</div>
+</div></section>
+
+<section id="experience" class="grey"><div class="wrap">
+<h2 data-ar="المحطات حتى الآن">The stops so far</h2>
+<ol class="stops">
+<li class="stop now"><time data-ar="سبتمبر 2024 حتى الآن">Sep 2024 to now</time><div class="rail"></div><div><h3 data-ar="مهندس DevOps">DevOps Engineer</h3><span class="where" data-ar="جهة سرية، الرياض">Confidential employer, Riyadh</span><p data-ar="نفذت منصة للمطورين باستخدام GitLab و Nexus و Portainer، وأنشأت مكونات CI/CD قابلة لإعادة الاستخدام، وبنيت منصة ذكاء اصطناعي ونشرتها.">Built a developer platform on GitLab, Nexus and Portainer, with reusable CI/CD components so teams don’t start from zero. Also built and deployed an AI platform.</p></div></li>
+<li class="stop"><time data-ar="ديسمبر 2023 إلى ديسمبر 2025">Dec 2023 to Dec 2025</time><div class="rail"></div><div><h3 data-ar="مطور Back End بدوام جزئي">Backend Developer, part-time</h3><span class="where" data-ar="Flawless، عن بُعد">Flawless, remote</span><p data-ar="بنيت مع مهندسة أخرى منصة للإرشاد المهني والحجوزات من الصفر، ثم حسّنت أداء الخدمات بنحو 70%.">Built a career guidance and booking platform from scratch with one other engineer, then made its services about 70% faster.</p></div></li>
+<li class="stop"><time data-ar="سبتمبر 2023 إلى أغسطس 2024">Sep 2023 to Aug 2024</time><div class="rail"></div><div><h3 data-ar="مهندس أول لتكامل الأنظمة">Senior Systems Integration Engineer</h3><span class="where" data-ar="Modprex، الرياض">Modprex, Riyadh</span><p data-ar="نفذت الدخول الموحد باستخدام Keycloak وخفّضت العمل اليدوي في تسجيل المستخدمين بنحو 70%، ونقلت أنظمة لجهات حكومية سعودية وربطتها ببعضها.">Set up single sign-on with Keycloak and cut manual onboarding by about 70%. Moved and connected systems for Saudi government clients.</p></div></li>
+<li class="stop"><time data-ar="نوفمبر 2022 إلى سبتمبر 2023">Nov 2022 to Sep 2023</time><div class="rail"></div><div><h3 data-ar="أخصائي تشغيل وتركيب">Operations and Installation Specialist</h3><span class="where" data-ar="Modprex، الرياض">Modprex, Riyadh</span><p data-ar="أتمتت تركيب الأنظمة باستخدام Python و Docker، حتى في الشبكات المعزولة عن الإنترنت.">Automated installations with Python and Docker, including networks with no internet access.</p></div></li>
+<li class="stop"><time data-ar="يوليو 2018 إلى مارس 2022">Jul 2018 to Mar 2022</time><div class="rail"></div><div><h3 data-ar="التشغيل والإدارة">Operations and Administration</h3><span class="where" data-ar="شركة معن بن حمد الجاسر وشركاه">Maan Al-Jasser &amp; Partners</span><p data-ar="عمل تشغيلي وإداري في شركة لصهر الحديد، قبل التفرغ للتقنية.">Worked in operations at an iron and steel company before moving into technology full time.</p></div></li>
+</ol>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2 data-ar="ما أعمل به">What I work with</h2>
+<dl class="rows">
+<div class="row"><dt data-ar="النشر والأتمتة">Delivery and automation</dt><dd>GitLab CI/CD, GitHub Actions, Terraform, Ansible, Nexus, SonarQube, Trivy, Bash, Python</dd></div>
+<div class="row"><dt data-ar="الهوية والدخول">Identity and sign-in</dt><dd>Keycloak, ZITADEL, OIDC, SAML, LDAP, Active Directory</dd></div>
+<div class="row"><dt data-ar="المراقبة">Monitoring</dt><dd>Grafana, Loki, Tempo, Mimir, Elastic, Splunk, AppDynamics</dd></div>
+<div class="row"><dt data-ar="الحاويات">Containers</dt><dd data-ar="Docker و Docker Swarm و Podman. إضافة إلى Kubernetes و OpenShift و Helm و Argo CD من خلال الشهادة والمشاريع والمختبر.">Docker, Docker Swarm and Podman. Kubernetes, OpenShift, Helm and Argo CD through certification, projects and lab work.</dd></div>
+<div class="row"><dt data-ar="الشهادات والتعليم">Certificates and degree</dt><dd data-ar="شهادة CKAD سارية حتى مارس 2027. شهادة LFCS من 2024 إلى 2026. بكالوريوس علوم الحاسب، جامعة الملك سعود.">CKAD, valid to March 2027. LFCS, 2024 to 2026. B.Sc. in Computer Science, King Saud University.</dd></div>
+</dl>
+</div></section>
+</main>
+<footer id="contact" class="end"><section><div class="wrap">
+<h2 data-ar="هل يحتاج فريقك إلى خط أوضح للنشر؟">Does your team need a clearer line to production?</h2>
+<p data-ar="راسلني عن أدوار هندسة المنصات أو DevOps، أو عن مشروع تعمل عليه. وأرسل لك سيرتي الذاتية عند الطلب.">Write to me about a platform or DevOps role, or something you’re building. I’ll send my CV if you ask.</p>
+<div class="links"><a class="btn dark" href="mailto:zaidalshreef@gmail.com" data-ar="راسلني بالبريد">Email me</a><a class="btn dark" href="https://www.linkedin.com/in/zaid-alsharif-">LinkedIn</a><a class="btn dark" href="https://github.com/zaidalshreef">GitHub</a></div>
+<small>zaidalshreef@gmail.com</small>
+</div></section></footer>
+<script>
+const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,small=matchMedia('(max-width:760px)');
+const T={en:{st:['Test','Infrastructure','Image','Scan','Deploy','Live'],side:'Stopped',
+say:['Building the app and running its tests.','Terraform creates the cluster, database and image registry.','Building the container image and storing it.','Trivy looks for known vulnerabilities.','Database changes run first, then Helm rolls out the new version.','Live. The health check passed.'],
+stop:'Stopped here. Trivy found a critical flaw, so nothing reached users.',idle:'Press the button to send a change down the line.',
+s:['Server 1','Server 2','Witness'],main:'Main database, taking writes',copy:'Live copy, read only',no:'Not in this setup',w:'Votes only, holds no data',off:'Stopped',vote:'Has a vote',lost:'Vote lost',nov:'No vote',
+kill:'Stop server 1',back:'Start server 1 again',ok:'Everything is running. Server 1 takes the writes.',bad:'One vote out of two isn’t a majority. Server 2 stays read only, and writes stop.',good:'Two votes out of three is a majority. Server 2 takes over, and writes continue.'},
+ar:{st:['الاختبار','البنية التحتية','الصورة','الفحص','النشر','مباشر'],side:'توقف',
+say:['بناء التطبيق وتشغيل اختباراته.','ينشئ Terraform الكلستر وقاعدة البيانات وسجل الصور.','بناء صورة الحاوية وحفظها.','يبحث Trivy عن الثغرات المعروفة.','تُنفّذ تغييرات قاعدة البيانات أولًا، ثم ينشر Helm النسخة الجديدة.','النسخة مباشرة الآن، ونجح فحص السلامة.'],
+stop:'توقف هنا. وجد Trivy ثغرة حرجة، فلم يصل شيء إلى المستخدمين.',idle:'اضغط الزر لإرسال تغيير على الخط.',
+s:['الخادم 1','الخادم 2','الشاهد'],main:'القاعدة الرئيسية، تستقبل الكتابة',copy:'نسخة حية للقراءة فقط',no:'غير موجود في هذا الإعداد',w:'يصوّت فقط ولا يحفظ بيانات',off:'متوقف',vote:'له صوت',lost:'فقد صوته',nov:'بلا صوت',
+kill:'أوقف الخادم 1',back:'شغّل الخادم 1 مجددًا',ok:'كل شيء يعمل، والخادم 1 يستقبل الكتابة.',bad:'صوت واحد من اثنين ليس أغلبية. يبقى الخادم 2 للقراءة فقط وتتوقف الكتابة.',good:'صوتان من ثلاثة أغلبية. يتولى الخادم 2 العمل وتستمر الكتابة.'}};
+let L='en',run=0,down=false,G;
+const W={big:{w:1200,h:270,p:[[50,90,0],[270,90,1],[340,90],[420,170],[490,170,2],[690,170,3],[770,170],[850,90],[920,90,4],[1140,90,5]],side:[[690,170],[750,230],[900,230]]},
+sm:{w:340,h:560,p:[[40,40,0],[40,135,1],[40,165],[90,215],[90,255,2],[90,340,3],[90,370],[40,420],[40,440,4],[40,530,5]],side:[[90,340],[130,380],[205,380]]}};
+function draw(){
+const s=small.matches?W.sm:W.big,rtl=L=='ar',X=x=>rtl?s.w-x:x,v=small.matches;
+const P=s.p.map(q=>[X(q[0]),q[1],q[2]]),S=s.side.map(q=>[X(q[0]),q[1]]),d=a=>'M'+a.map(q=>q[0]+' '+q[1]).join('L');
+const lab=(x,y,t,a)=>`<text x="${x}" y="${y}" text-anchor="${a}">${t}</text>`,e=rtl?-1:1;
+let h=`<svg viewBox="0 0 ${s.w} ${s.h}" role="img" aria-label="${T[L].st.join(', ')}" direction="ltr"><path d="${d(S)}" fill="none" stroke="#ff7389" stroke-width="10" stroke-dasharray="4 14" stroke-linecap="round"/><path d="${d(P)}" fill="none" stroke="#3ddc97" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>`;
+P.forEach(q=>{if(q[2]===undefined)return;h+=`<circle id="s${q[2]}" cx="${q[0]}" cy="${q[1]}" r="17" fill="#053a2e" stroke="#3ddc97" stroke-width="7"/>`;
+h+=v?lab(q[0]+34*e,q[1]+7,T[L].st[q[2]],'start'):lab(q[0],q[1]-38,T[L].st[q[2]],'middle')});
+const z=S[2];h+=`<circle id="sx" cx="${z[0]}" cy="${z[1]}" r="13" fill="#053a2e" stroke="#ff7389" stroke-width="6"/>`+lab(z[0]+(v?26:30)*e,z[1]+7,T[L].side,'start');
+h+='<g id="train"><rect x="-32" y="-15" width="64" height="30" rx="9" fill="#2563eb" stroke="#fff" stroke-width="4"/><path d="M-17-3h10M-3-3H7M11-3h9" stroke="#fff" stroke-width="7"/></g></svg>';
+$('#map').innerHTML=h;
+if(rtl)document.querySelectorAll('#map text').forEach(t=>{t.setAttribute('direction','rtl')});
+G={P,S};put(P[0],P[1]);say(T[L].idle)}
+const say=t=>$('#say').textContent=t;
+function put(a,b,k=0){const x=a[0]+(b[0]-a[0])*k,y=a[1]+(b[1]-a[1])*k;let r=Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI;if(r>90)r-=180;if(r<-90)r+=180;$('#train').setAttribute('transform',`translate(${x} ${y}) rotate(${r})`)}
+const wait=t=>new Promise(r=>setTimeout(r,t));
+function go(a,b,id){const n=Math.hypot(b[0]-a[0],b[1]-a[1]),D=calm?0:n*(small.matches?5:3.4);return new Promise(r=>{const t0=performance.now();(function f(t){if(id!=run)return r();const k=D?Math.min(1,(t-t0)/D):1;put(a,b,Math.max(0,k));k<1?requestAnimationFrame(f):r()})(t0)})}
+async function send(){const id=++run,bad=$('#bad').checked,{P,S}=G;$('#send').disabled=true;
+for(let i=0;i<6;i++)$('#s'+i).setAttribute('fill','#053a2e');$('#sx').setAttribute('fill','#053a2e');
+for(let i=0;i<P.length;i++){const q=P[i];if(i)await go(P[i-1],q,id);if(id!=run)return;
+if(q[2]!==undefined){say(T[L].say[q[2]]);await wait(calm?900:q[2]==5?0:750);if(id!=run)return;
+if(q[2]==3&&bad){for(let j=1;j<S.length;j++)await go(S[j-1],S[j],id);if(id!=run)return;$('#sx').setAttribute('fill','#ff7389');say(T[L].stop);break}
+$('#s'+q[2]).setAttribute('fill','#fff')}}
+$('#send').disabled=false}
+function rack(){const t=T[L],three=$('[name=v]:checked').value=='3',up=down&&three;
+const b=(c,n,r,v)=>`<div class="srv ${c}"><b>${n}</b><span>${r}</span><span class="v">${v}</span></div>`;
+$('#rack').innerHTML=(down?b('off',t.s[0],t.off,t.lost):b('main',t.s[0],t.main,t.vote))+b(up?'main':'',t.s[1],up?t.main:t.copy,t.vote)+(three?b('',t.s[2],t.w,t.vote):b('none',t.s[2],t.no,t.nov));
+$('#kill').textContent=down?t.back:t.kill;$('#result').textContent=!down?t.ok:three?t.good:t.bad}
+function lang(l){L=l;run++;const h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-ar]').forEach(e=>{e.dataset.en??=e.innerHTML;e.innerHTML=e.dataset[l]});
+const b=$('#lang');b.textContent=l=='ar'?'English':'العربية';b.lang=l=='ar'?'en':'ar';$('#send').disabled=false;draw();rack();try{localStorage.lang=l}catch{}}
+$('#lang').onclick=()=>lang(L=='ar'?'en':'ar');$('#send').onclick=send;$('#kill').onclick=()=>{down=!down;rack()};
+document.querySelectorAll('[name=v]').forEach(r=>r.onchange=rack);let was=small.matches;small.onchange=()=>{if(was==small.matches)return;was=small.matches;run++;$('#send').disabled=false;draw()};
+let s;try{s=localStorage.lang}catch{}
+const q=new URLSearchParams(location.search).get('lang');lang((q||s)=='ar'?'ar':'en');if(!calm)setTimeout(()=>{if(run==1)send()},900);
+</script>
+</body>
+</html>
